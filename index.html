@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Site</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="controls">
+      <button id="lang-btn">Badili kwenda Kiswahili</button>
+      <button id="theme-btn">Dark Mode</button>
+    </div>
+
+    <h1 id="greeting">Hello, world!</h1>
+    <p id="intro">This is my first web page.</p>
+
+    <h2 id="about-heading">About me</h2>
+    <p id="bio">I speak English and Kiswahili, and I'm learning to code.</p>
+
+    <section class="quote-box">
+      <h2>Daily Spark</h2>
+      <p id="quote-text">Loading a quote...</p>
+      <p id="quote-author" class="quote-author"></p>
+      <button id="new-quote-btn" type="button">New Quote</button>
+    </section>
+
+    <h2>What I'm Learning</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Structuring headings, paragraphs, links, forms, and images.</p>
+      </div>
+      <div class="card">
+        <h3>CSS</h3>
+        <p>Styling colors, dark mode, spacing, and responsive layouts.</p>
+      </div>
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Adding language toggles, dynamic lists, and localStorage.</p>
+      </div>
+    </div>
+
+    <section class="quiz-box">
+      <h2>Quick Web Quiz</h2>
+      <p id="quiz-progress" class="quiz-meta"></p>
+      <p id="quiz-question" class="quiz-question"></p>
+      <div id="quiz-options" class="quiz-options"></div>
+      <p id="quiz-feedback" class="quiz-feedback"></p>
+      <button id="quiz-restart-btn" type="button" class="secondary-btn" hidden>Play Again</button>
+    </section>
+
+    <h2>My favorite links</h2>
+    <ul>
+      <li><a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp</a></li>
+    </ul>
+
+    <h2>My picture</h2>
+    <img src="photo.jpg" alt="A student smiling while coding on a laptop at a desk">
+
+    <h2>Visitor Shoutouts</h2>
+    <form id="shoutout-form">
+      <input
+        type="text"
+        id="shoutout-input"
+        placeholder="Write a quick note..."
+        required
+      >
+      <button type="submit">Post Note</button>
+    </form>
+    <ul id="shoutout-list"></ul>
+
+    <script src="script.js"></script>
+  </body>
+</html>
